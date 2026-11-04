@@ -37,11 +37,14 @@ I like working end to end: starting from a question, finding and cleaning the da
 ## 🛠️ Tools
 
 **Languages:** Python · R · SQL
-**Data & ML:** pandas · NumPy · scikit-learn · statsmodels · XGBoost · sentence-transformers · FAISS · Docling · spaCy
-**GIS:** GeoPandas · Shapely · OSMnx · QGIS · GDAL/ogr2ogr · MapLibre GL JS · CesiumJS · kepler.gl · PMTiles
-**Data storage:** MongoDB · SQL databases
-**Other:** Git & GitHub Pages · Jupyter · Google Colab · Excel
 
+**Data & ML:** pandas · NumPy · scikit-learn · statsmodels · XGBoost · sentence-transformers · FAISS · Docling · spaCy
+
+**GIS:** GeoPandas · Shapely · OSMnx · QGIS · GDAL/ogr2ogr · MapLibre GL JS · CesiumJS · kepler.gl · PMTiles
+
+**Data storage:** MongoDB · SQL databases
+
+**Other:** Git & GitHub Pages · Jupyter · Google Colab · Excel
 ---
 
 ## 📫 Contact
