@@ -1,6 +1,6 @@
 # Hi, I'm Carlo Pegoraro 👋
 
-**Data Analyst · GIS & Geospatial Analysis** — Milan, Italy
+**Data Analyst · Data Scientist** — Milan, Italy
 
 MSc in Data Science (University of Milano-Bicocca, 2026) and BSc in Statistics and Economics.
 I like working end to end: starting from a question, finding and cleaning the data, analysing it and delivering something people can use — interactive maps, dashboards and reports.
